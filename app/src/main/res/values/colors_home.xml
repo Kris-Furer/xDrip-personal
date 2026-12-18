@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Design tokens for the redesigned home screen (activity_home.xml). Kept in a
+     separate file so the redesign does not touch the shared colors.xml. -->
+<resources>
+    <color name="home_background">#0A0A0A</color>
+    <color name="home_surface">#111111</color>
+    <color name="home_surface_pressed">#1F1F1F</color>
+    <color name="home_border">#2E2E2E</color>
+    <color name="home_text_primary">#EDEDED</color>
+    <color name="home_text_secondary">#A1A1A1</color>
+    <color name="home_accent">#50E3C2</color>
+    <color name="home_danger">#FF5C5C</color>
+    <color name="home_ripple">#33FFFFFF</color>
+</resources>
